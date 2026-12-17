@@ -1,0 +1,18 @@
+{
+  "ValidLogin": {
+    "Username": "standard_user",
+    "Password": "secret_sauce"
+  },
+  "InvalidLogin": {
+    "Username": "invalid_user",
+    "Password": "wrong_password"
+  },
+  "LockedOutUser": {
+    "Username": "locked_out_user",
+    "Password": "secret_sauce"
+  },
+  "ProblemUser": {
+    "Username": "problem_user",
+    "Password": "secret_sauce"
+  }
+}
